@@ -1,0 +1,17 @@
+node_modules/
+.next/
+__pycache__/
+*.pyc
+.env
+venv/
+*.egg-info/
+dist/
+build/
+.vscode/
+.idea/
+*.db
+*.xlsx
+*.csv
+uploads/
+backend/pgdata/
+dump.rdb
